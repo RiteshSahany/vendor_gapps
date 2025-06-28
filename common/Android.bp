@@ -167,7 +167,7 @@ prebuilt_etc {
 prebuilt_etc {
     name: "gms_fsverity_cert.der",
     src: "proprietary/product/etc/security/fsverity/gms_fsverity_cert.der",
-    relative_install_path: "security",
+    relative_install_path: "security/fsverity",
     filename_from_src: true,
     product_specific: true,
 }
