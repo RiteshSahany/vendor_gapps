@@ -37,7 +37,7 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/gapps/overlay
 
 PRODUCT_PACKAGES += \
-    GmsSettingsOverlay \
     GmsOverlay \
+    GmsSettingsOverlay \
     GmsSettingsProviderOverlay \
     GmsSetupWizardOverlay

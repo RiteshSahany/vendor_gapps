@@ -307,7 +307,7 @@ if __name__ == "__main__":
                 name="common",
                 soong_imports=[],
                 additional_namespaces=["vendor/gapps/overlay"],
-                additional_packages=[x.name for x in Path("overlay").glob("*Overlay")],
+                additional_packages=sorted([x.name for x in Path("overlay").glob("*Overlay")]),
                 additional_makefiles_to_inherit=[],
             ),
             GappsTarget(
