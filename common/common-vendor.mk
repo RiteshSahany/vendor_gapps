@@ -24,7 +24,8 @@ PRODUCT_PACKAGES += \
     google_build.xml \
     privapp-permissions-google-product.xml \
     privapp-permissions-google-system-ext.xml \
-    privapp-permissions-mtg.xml
+    privapp-permissions-mtg.xml \
+    sysconfig_contextual_search.xml
 
 ifeq ($(TARGET_IS_GROUPER),)
 PRODUCT_PACKAGES += \
